@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-aws
+langchain-chroma
+chromadb
+python-dotenv
+pydantic
+boto3
